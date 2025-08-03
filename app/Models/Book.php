@@ -16,7 +16,7 @@ class Book extends Model
     {
         return $this->belongsTo(Author::class);
     }
-    public function image(){
-        return $this->morphToMany(Image::class,'imageables','imageable_id','image_id');
-    }
+    // public function image(){
+    //     return $this->morphToMany(Image::class,'imageables','imageable_id','image_id');
+    // }
 }
